@@ -1,0 +1,13 @@
+{
+  "name": "working-hours-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A three-page Express website available during weekday working hours.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
